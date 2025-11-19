@@ -16,8 +16,7 @@ export const attendanceController = {
         WHERE emp_id = ? 
           AND MONTH(date) = ? 
           AND YEAR(date) = ?
-        ORDER BY date DESC
-      `, [empId, targetMonth, targetYear]);
+        ORDER BY date DESC        `, [empId, targetMonth, targetYear]);
 
       const today = new Date().toISOString().split('T')[0];
       const [todayRecord] = await pool.query(`

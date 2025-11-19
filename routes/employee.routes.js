@@ -1,26 +1,4 @@
-﻿// // routes/employee.routes.js
-// import { Router } from "express";
-// import employeeController from "../controllers/employee/employee.controller.js";
-// import authMiddleware from "../middleware/auth.js";
-
-// const router = Router();
-
-// // All endpoints are protected
-// router.get("/dashboard", authMiddleware, employeeController.getDashboard);
-// router.get("/attendance", authMiddleware, employeeController.getAttendance);
-// router.post("/checkin", authMiddleware, employeeController.checkIn);
-// router.post("/checkout", authMiddleware, employeeController.checkOut);
-// router.get("/leaves", authMiddleware, employeeController.getLeaves);
-// router.post("/leaves", authMiddleware, employeeController.applyLeave);
-// router.get("/profile", authMiddleware,employeeController.getProfile);    
-// router.put("/profile", authMiddleware,employeeController.updateProfile); 
- 
-
-
-// export default router;
-
-// routes/employee.routes.js
-import express from "express";
+﻿import express from "express";
 import authMiddleware from "../middleware/auth.js";
 import dashboardController from "../controllers/employee/dashboard.controller.js";
 import attendanceController from "../controllers/employee/attendance.controller.js";
